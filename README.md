@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Дмитрий Дамианов — инженер: Rust, P2P, Android, OpenWrt" width="100%">
+  <img src="assets/banner.svg" alt="Дмитрий Дамианов — инженер: Rust, WSS, Android, OpenWrt" width="100%">
 </div>
 
-**Дмитрий Дамианов (imbazyx)** — инженер. Делаю закрытый P2P-мессенджер **Unclavix** на Rust: E2E-шифрование, клиенты для Android, узлы на OpenWrt. Беру заказы на Telegram-ботов, Android-приложения и веб-панели.
+**Дмитрий Дамианов (imbazyx)** — инженер. Делаю закрытый мессенджер **Unclavix** по приглашениям: тонкий клиент для Android, единый узел сети на Rust, E2E-шифрование личных сообщений. Релеи-узлы на OpenWrt — в планах. Беру заказы на Telegram-ботов, Android-приложения и веб-панели.
 
 <p align="center">
   <a href="https://t.me/imbazyx"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40imbazyx-22D3EE?style=for-the-badge&logo=telegram&logoColor=05070D&labelColor=0D1320"></a>
@@ -12,9 +12,9 @@
 
 ## · ✦ · Что я строю
 
-<a href="https://h3363t.online"><img src="assets/card-unclavix.svg" alt="Unclavix — закрытый P2P-мессенджер на Rust" width="100%"></a>
+<a href="https://h3363t.online"><img src="assets/card-unclavix.svg" alt="Unclavix — закрытый мессенджер по приглашениям на Rust" width="100%"></a>
 
-Android-клиент в работе, клиент для ПК в разработке. Код закрыт, доступ по приглашениям.
+Тонкий Android-клиент без локального ядра, единый узел сети, E2E-защита личных сообщений. Клиент для ПК в разработке. Код закрыт, доступ по приглашениям.
 
 <a href="https://github.com/imbazyx/OpenFlux"><img src="assets/card-openflux.svg" alt="OpenFlux — TCP-туннель на Go" width="100%"></a>
 
@@ -28,15 +28,15 @@ Android-клиент в работе, клиент для ПК в разрабо
 
 ```mermaid
 flowchart LR
-  A[Android-клиент] <-->|P2P · Noise| B[Клиент участника]
-  A <--> R[Релей-узел: OpenWrt / ТВ-бокс]
-  B <--> R
-  T[OpenFlux: транспорт через сервисы документов, в планах] -.-> R
+  A[Android-клиент] -->|WSS · TLS| R[Узел сети: X3]
+  B[Телефон участника] -->|WSS · TLS| R
+  T[Пассивный SNI-релей, в планах] -.-> R
 ```
 
 - Личные сообщения шифруются на устройствах участников (Ed25519 · X25519 · AES-256-GCM), ключи остаются у них.
-- Релей помогает установить соединение и хранит только зашифрованные данные. Состав ленты и сообществ сервер видит.
-- Регистрации нет, доступ по приглашениям.
+- Узел передаёт сообщения и хранит личные сообщения только в зашифрованном виде. Состав ленты и сообществ он видит.
+- Регистрации нет: аккаунты создаёт администрация по приглашению.
+- Веб-версии нет и не будет. Клиент для ПК в разработке, iOS в планах.
 
 ## · ✦ · Стек
 
@@ -57,7 +57,7 @@ Telegram-боты · Android-приложения · веб-панели и са
 
 ## · ✦ · English
 
-**Dmitry Damianov** — engineer behind Unclavix, a closed P2P messenger in Rust. Also available for Telegram bots, Android apps and web panels.
+**Dmitry Damianov** — engineer behind Unclavix, a closed invite-only messenger in Rust. Also available for Telegram bots, Android apps and web panels.
 Rust · Kotlin · Go · OpenWrt · Linux.
 
 <p align="center"><a href="https://t.me/imbazyx"><b>Написать в Telegram →</b></a></p>
