@@ -1,65 +1,159 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Дмитрий Дамианов — инженер: Rust, WSS, Android, OpenWrt" width="100%">
+  <img src="assets/banner.svg" alt="IMBAZYX — Digital Project &amp; AI Operations Manager" width="100%">
 </div>
-
-**Дмитрий Дамианов (imbazyx)** — инженер. Делаю закрытый мессенджер **Unclavix** по приглашениям: тонкий клиент для Android, единый узел сети на Rust, E2E-шифрование личных сообщений. Релеи-узлы на OpenWrt — в планах. Беру заказы на Telegram-ботов, Android-приложения и веб-панели.
 
 <p align="center">
   <a href="https://t.me/imbazyx"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40imbazyx-22D3EE?style=for-the-badge&logo=telegram&logoColor=05070D&labelColor=0D1320"></a>
-  <a href="https://github.com/imbazyx"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-imbazyx-8B5CF6?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=0D1320"></a>
-  <a href="https://h3363t.online"><img alt="Сайт" src="https://img.shields.io/badge/Сайт-Unclavix-22D3EE?style=for-the-badge&labelColor=0D1320"></a>
+  <a href="https://h3363t.online"><img alt="Unclavix" src="https://img.shields.io/badge/Project-Unclavix-8B5CF6?style=for-the-badge&labelColor=0D1320"></a>
+  <a href="README.ru.md"><img alt="Русская версия" src="https://img.shields.io/badge/Русский-версия-22D3EE?style=for-the-badge&labelColor=0D1320"></a>
 </p>
 
-## · ✦ · Что я строю
+## What I do
 
-<a href="https://h3363t.online"><img src="assets/card-unclavix.svg" alt="Unclavix — закрытый мессенджер по приглашениям на Rust" width="100%"></a>
+I organize and manage digital product development using AI-powered tools and autonomous AI agents.
 
-Тонкий Android-клиент без локального ядра, единый узел сети, E2E-защита личных сообщений. Клиент для ПК в разработке. Код закрыт, доступ по приглашениям.
+My focus is on project architecture planning, requirements engineering, task decomposition, workflow coordination, quality assurance and product delivery.
 
-<a href="https://github.com/imbazyx/OpenFlux"><img src="assets/card-openflux.svg" alt="OpenFlux — TCP-туннель на Go" width="100%"></a>
+**I am not a professional software developer.** I focus on managing the development process, coordinating AI tools, validating results and ensuring that products meet their requirements.
 
-Транспортный слой: подключаемые транспорты и бэкенды выхода L3/L4. Открытый код.
+> Русскоязычная версия — [README.ru.md](README.ru.md)
 
-<a href="https://github.com/imbazyx/openwrt-netctrl"><img src="assets/card-netctrl.svg" alt="openwrt-netctrl — панель управления роутерами" width="100%"></a>
+## Core competencies
 
-Веб-панель флота роутеров OpenWrt и [Android-клиент](https://github.com/imbazyx/openwrt-netctrl-android) к ней. Открытый код.
+**Project management**
 
-## · ✦ · Как устроен Unclavix
+- Project planning
+- Requirements management
+- Task decomposition
+- Dependency management
+- Workflow organization
+- Progress tracking
+- Quality control
+
+**AI-assisted development**
+
+- AI agent orchestration
+- AI-assisted technical specification
+- Multi-agent workflow coordination
+- Management of AI-generated implementation
+- Result validation
+- Acceptance testing
+
+**Operations management**
+
+- Process organization
+- Documentation management
+- Coordination of contributors
+- Quality assurance
+- Process optimization
+
+## Featured project — Unclavix
+
+<a href="https://h3363t.online"><img src="assets/card-unclavix.svg" alt="Unclavix — AI-managed product development case study" width="100%"></a>
+
+**Unclavix — AI-managed digital product development case study.**
+
+Unclavix is an independently initiated messenger project developed with the assistance of AI-powered coding tools. The project demonstrates the ability to organize and manage a complex software development process without personally writing the source code.
+
+Functional scope:
+
+- Personal messaging
+- Communities
+- Social feed
+- Voting functionality
+- User profiles
+- Connections between users
+
+Video calls are not implemented yet.
+
+**Status:** working product — testing and ongoing development. Closed invite-only network; no commercial operation is claimed.
+
+### My role
+
+- Product concept and vision
+- Requirements definition
+- Project planning
+- Technical task organization
+- Task decomposition
+- Dependency tracking
+- AI agent coordination
+- Functional validation
+- Testing coordination
+- Product acceptance
+- Ongoing product development management
+
+### How the work is organized
 
 ```mermaid
 flowchart LR
-  A[Android-клиент] -->|WSS · TLS| R[Узел сети: X3]
-  B[Телефон участника] -->|WSS · TLS| R
-  T[Пассивный SNI-релей, в планах] -.-> R
+  A[Product vision] --> B[Requirements]
+  B --> C[Architecture planning]
+  C --> D[Task decomposition]
+  D --> E[AI-assisted implementation]
+  E --> F[Testing]
+  F --> G[Validation]
+  G --> H[Acceptance]
+  H --> A
 ```
 
-- Личные сообщения шифруются на устройствах участников (Ed25519 · X25519 · AES-256-GCM), ключи остаются у них.
-- Узел передаёт сообщения и хранит личные сообщения только в зашифрованном виде. Состав ленты и сообществ он видит.
-- Регистрации нет: аккаунты создаёт администрация по приглашению.
-- Веб-версии нет и не будет. Клиент для ПК в разработке, iOS в планах.
+Implementation at the "AI-assisted implementation" stage is produced by AI coding agents. My work covers the stages around it: formulation, decomposition, coordination and acceptance.
 
-## · ✦ · Стек
+## Other projects
 
-<p>
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-22D3EE?style=flat-square&logo=rust&logoColor=05070D&labelColor=0D1320">
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-22D3EE?style=flat-square&logo=kotlin&logoColor=05070D&labelColor=0D1320">
-  <img alt="Go" src="https://img.shields.io/badge/Go-22D3EE?style=flat-square&logo=go&logoColor=05070D&labelColor=0D1320">
-  <img alt="OpenWrt" src="https://img.shields.io/badge/OpenWrt-22D3EE?style=flat-square&logo=openwrt&logoColor=05070D&labelColor=0D1320">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-22D3EE?style=flat-square&logo=linux&logoColor=05070D&labelColor=0D1320">
-  <img alt="Git" src="https://img.shields.io/badge/Git-22D3EE?style=flat-square&logo=git&logoColor=05070D&labelColor=0D1320">
-</p>
+<a href="https://github.com/imbazyx/OpenFlux"><img src="assets/card-openflux.svg" alt="OpenFlux — tunnel over document-collaboration services" width="100%"></a>
 
-## · ✦ · Беру заказы
+**Purpose:** a client that tunnels traffic over document-collaboration services, for networks where an ordinary VPN is blocked.
+**Problem:** direct tunnelling is unreliable on filtered networks.
+**Scope:** Android and Windows clients sharing one interface; exit-node operator build; per-app routing; in-app updates.
+**Role:** project organization, requirements and release coordination. The core and the client UI are derived from upstream open-source projects by other authors ([meepo161](https://github.com/meepo161), [p1neappleXpress](https://github.com/p1neappleXpress), [damnurmum](https://github.com/damnurmum)) and are used with their agreement; the credits are recorded in the repository.
+**Status:** released builds, maintained fork. License GPL-3.0.
 
-Telegram-боты · Android-приложения · веб-панели и сайты. Как работаю: **бриф** → **план и сроки** → **разработка с промежуточными демо** → **передача с инструкциями и поддержкой**.
+<a href="https://github.com/imbazyx/openwrt-netctrl"><img src="assets/card-netctrl.svg" alt="OpenWrt NetCtrl — web panel for a fleet of routers" width="100%"></a>
 
-<img alt="Открыт к проектам" src="https://img.shields.io/badge/СЕЙЧАС-Открыт%20к%202–3%20проектам%20в%20месяц-F59E0B?style=flat-square&labelColor=0D1320">
+**Purpose:** one web panel for a fleet of OpenWrt routers.
+**Problem:** routers have no single place for monitoring, configuration and access.
+**Scope:** real-time metrics, router map, SSH terminal in the browser, LuCI auto-login, metric history, UCI snapshots, configuration push, Telegram alerts, router agent, groups and tags, database backup.
+**Role:** project organization, requirements, task decomposition, acceptance of the delivered implementation.
+**Status:** working panel, distributed as a Docker container. License MIT.
 
-## · ✦ · English
+Related: [OpenWrt NetCtrl Android](https://github.com/imbazyx/openwrt-netctrl-android) — a native Android wrapper around the same panel (login screen plus WebView, so the UI updates without a new APK); release v1.1.0.
 
-**Dmitry Damianov** — engineer behind Unclavix, a closed invite-only messenger in Rust. Also available for Telegram bots, Android apps and web panels.
-Rust · Kotlin · Go · OpenWrt · Linux.
+## AI tools & workflow
 
-<p align="center"><a href="https://t.me/imbazyx"><b>Написать в Telegram →</b></a></p>
+The tools below are used as an execution layer. They are not the subject of the work; the management model around them is.
 
-<sub>Unclavix разрабатывается в исследовательских целях.</sub>
+| Tool | Role in the workflow |
+|---|---|
+| ChatGPT | Requirements discussion, project framing, review of specifications, documentation |
+| Claude Code | Implementation of scoped tasks by an AI coding agent under review |
+| Qwen Code | Alternative implementation agent for separate task streams |
+| DeepSeek Harness | Agent orchestration and tooling for agent-driven tasks |
+
+Workflow: a task is formulated as a written specification, split into steps with explicit dependencies, assigned to an agent, then reviewed against the specification. A result is accepted only after it is compared with the original requirements. Findings are written down so the next task starts from verified facts rather than from assumptions.
+
+What this model does not claim: that I write source code, review it line by line, or make architectural decisions on my own. Architecture options are proposed by AI tools and by contributors; I select, sequence and accept them against the product requirements.
+
+## Education & background
+
+**Education**
+
+- Specialist Degree in Social Pedagogy — Taganrog State Pedagogical Institute, 2008
+- Master's Degree in Management, specialization Political Management — Southern Federal University, Taganrog, 2021
+
+**Professional background**
+
+- Social Shelter, Taganrog — social work
+- Military service
+- Hotel Malikon — assistant administrator
+- School No. 29 — teacher
+- Children's Home No. 3 — social educator and educator
+- Digital content creation and YouTube streaming
+- DONMAF — management activities
+- Independent digital product management — current
+
+## Contact
+
+- Telegram: [@imbazyx](https://t.me/imbazyx)
+- Unclavix: [h3363t.online](https://h3363t.online)
+
+<sub>Unclavix is developed for research purposes.</sub>
