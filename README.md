@@ -4,8 +4,7 @@
 
 <p align="center">
   <a href="https://t.me/imbazyx"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40imbazyx-22D3EE?style=for-the-badge&logo=telegram&logoColor=05070D&labelColor=0D1320"></a>
-  <a href="https://h3363t.online"><img alt="Unclavix" src="https://img.shields.io/badge/Project-Unclavix-8B5CF6?style=for-the-badge&labelColor=0D1320"></a>
-  <a href="README.ru.md"><img alt="Русская версия" src="https://img.shields.io/badge/Русский-версия-22D3EE?style=for-the-badge&labelColor=0D1320"></a>
+ <a href="README.ru.md"><img alt="Русская версия" src="https://img.shields.io/badge/Русский-версия-22D3EE?style=for-the-badge&labelColor=0D1320"></a>
 </p>
 
 ## Introduction
@@ -50,7 +49,7 @@ I am not a professional software developer and I do not present myself as one. W
 
 - Team coordination (10 staff in hotel operations)
 - Order management and logistics coordination
-- Customer and partner communication (cold and warm calls, email campaigns)
+- Customer and partner communication (cold and hot calls, email campaigns)
 - Process organization, documentation and quality control
 
 ## AI Project Management Methodology
@@ -87,11 +86,9 @@ flowchart LR
 
 ## Featured Project — Unclavix
 
-<a href="https://h3363t.online"><img src="assets/card-unclavix.svg" alt="Unclavix — AI-assisted product development case study" width="100%"></a>
+<img src="assets/card-unclavix.svg" alt="Unclavix — AI-assisted product development case study" width="100%">
 
 **Unclavix is an independently initiated messenger and social communication platform developed through AI-assisted software development workflows. Work started in March 2026.**
-
-The project site may lag behind this description; where it differs from the statements below, the statements below are correct.
 
 I manage the project from the product and management perspective: defining requirements, evaluating proposed solutions, prioritizing functionality, coordinating AI agents, organizing implementation tasks, reviewing validation reports and managing product acceptance.
 
@@ -134,7 +131,7 @@ The project demonstrates AI-assisted digital product management, not personal so
 - **Purpose:** connectivity for networks where an ordinary VPN is blocked.
 - **Scope:** Android and Windows clients sharing one interface; exit-node operator build; per-app routing; in-app updates.
 - **Status:** released builds, maintained fork. Upstream license GPL-3.0.
-- **Role:** project organization, requirements and release coordination. The client interface comes from [meepo161](https://github.com/meepo161) and is used with the author's agreement; the core comes from [p1neappleXpress](https://github.com/p1neappleXpress) and parts of the protocol from [damnurmum](https://github.com/damnurmum). The core and protocol upstreams are GPL-3.0; the client interface is used with the author's agreement. Credits are recorded in the repository. I do not claim authorship of the upstream code.
+- **Role:** project organization, requirements and release coordination. The client application is built on [OpenFluxClient](https://github.com/meepo161/OpenFluxClient) by [meepo161](https://github.com/meepo161) — the client code is not my development. The core is a separate third-party component ([p1neappleXpress](https://github.com/p1neappleXpress)), which is not my development either and is distributed freely under GPL-3.0 as declared in the upstream repository; parts of the protocol come from [damnurmum](https://github.com/damnurmum). Credits are recorded in the repository. I do not claim authorship of the client code or of the core.
 
 <a href="https://github.com/imbazyx/openwrt-netctrl"><img src="assets/card-netctrl.svg" alt="OpenWrt NetCtrl — web panel for a fleet of routers" width="100%"></a>
 
@@ -172,7 +169,7 @@ This model does not claim that I write source code, review it line by line, or m
 Own digital products built with AI tools. Flagship project: Unclavix.
 
 **DONMAF — Manager**
-Order management, logistics coordination and operations management: cold calls, warm calls, email campaigns, communication with drivers, order support and control of the process from order intake to the delivery of small architectural forms.
+Order management, logistics coordination and operations management: cold calls, hot calls, email campaigns, communication with drivers, order support and control of the process from order intake to the delivery of small architectural forms.
 
 **YouTube — content creator and streamer**
 Content creation and live streaming on a YouTube channel.
@@ -216,6 +213,5 @@ Work with children in a social institution.
 ## Contact
 
 - Telegram: [@imbazyx](https://t.me/imbazyx)
-- Unclavix: [h3363t.online](https://h3363t.online)
 
 <sub>Unclavix is developed for research purposes.</sub>
