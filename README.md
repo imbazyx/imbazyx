@@ -148,7 +148,7 @@ What this model does not claim: that I write source code, review it line by line
 - School No. 29 — teacher
 - Children's Home No. 3 — social educator and educator
 - Digital content creation and YouTube streaming
-- DONMAF — management activities
+- DONMAF — management activities (2016–2017)
 - Independent digital product management — current
 
 ## Contact
