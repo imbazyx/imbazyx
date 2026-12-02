@@ -130,8 +130,8 @@ The project demonstrates AI-assisted digital product management, not personal so
 
 - **Purpose:** connectivity for networks where an ordinary VPN is blocked.
 - **Scope:** Android and Windows clients sharing one interface; exit-node operator build; per-app routing; in-app updates.
-- **Status:** released builds, maintained fork. Upstream license GPL-3.0.
-- **Role:** project organization, requirements and release coordination. The client application is built on [OpenFluxClient](https://github.com/meepo161/OpenFluxClient) by [meepo161](https://github.com/meepo161) — the client code is not my development. The core is a separate third-party component ([p1neappleXpress](https://github.com/p1neappleXpress)), which is not my development either and is distributed freely under GPL-3.0 as declared in the upstream repository; parts of the protocol come from [damnurmum](https://github.com/damnurmum). Credits are recorded in the repository. I do not claim authorship of the client code or of the core.
+- **Status:** released builds, maintained build repository. Core license: GPL-3.0 as declared in the upstream core repository; the client repository (meepo161/OpenFluxClient) declares no license.
+- **Role:** project organization, requirements and release coordination. The client application is built on [OpenFluxClient](https://github.com/meepo161/OpenFluxClient) by [meepo161](https://github.com/meepo161) — the client code is not my development. The core is a separate third-party component ([p1neappleXpress/OpenFlux](https://github.com/p1neappleXpress/OpenFlux)), which is not my development either and is distributed freely under GPL-3.0 as declared in the upstream repository; parts of the protocol come from [damnurmum](https://github.com/damnurmum). Credits are recorded in the repository. I do not claim authorship of the client code or of the core.
 
 <a href="https://github.com/imbazyx/openwrt-netctrl"><img src="assets/card-netctrl.svg" alt="OpenWrt NetCtrl — web panel for a fleet of routers" width="100%"></a>
 
