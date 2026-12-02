@@ -91,7 +91,9 @@ flowchart LR
 
 **Unclavix is an independently initiated messenger and social communication platform developed through AI-assisted software development workflows. Work started in March 2026.**
 
-I lead the project from the product and management perspective: defining requirements, evaluating proposed solutions, prioritizing functionality, coordinating AI agents, organizing implementation tasks, reviewing validation reports and managing product acceptance.
+The project site may lag behind this description; where it differs from the statements below, the statements below are correct.
+
+I manage the project from the product and management perspective: defining requirements, evaluating proposed solutions, prioritizing functionality, coordinating AI agents, organizing implementation tasks, reviewing validation reports and managing product acceptance.
 
 The project demonstrates my ability to organize and coordinate the development of a complex digital product using AI-powered tools without personally writing the source code.
 
@@ -119,7 +121,7 @@ Video calls are not implemented yet.
 - Coordinated task execution
 - Organized testing
 - Checked results against the requirements
-- Ongoing management of product development
+- Managing product development on an ongoing basis
 
 The project demonstrates AI-assisted digital product management, not personal software engineering.
 
@@ -131,8 +133,8 @@ The project demonstrates AI-assisted digital product management, not personal so
 
 - **Purpose:** connectivity for networks where an ordinary VPN is blocked.
 - **Scope:** Android and Windows clients sharing one interface; exit-node operator build; per-app routing; in-app updates.
-- **Status:** released builds, maintained fork. Upstream licence GPL-3.0.
-- **Role:** project organization, requirements and release coordination. The client interface comes from [meepo161](https://github.com/meepo161) and is used with the author's agreement; the core comes from [p1neappleXpress](https://github.com/p1neappleXpress) and parts of the protocol from [damnurmum](https://github.com/damnurmum), both open-source upstreams under GPL-3.0. Credits are recorded in the repository. I do not claim authorship of the upstream code.
+- **Status:** released builds, maintained fork. Upstream license GPL-3.0.
+- **Role:** project organization, requirements and release coordination. The client interface comes from [meepo161](https://github.com/meepo161) and is used with the author's agreement; the core comes from [p1neappleXpress](https://github.com/p1neappleXpress) and parts of the protocol from [damnurmum](https://github.com/damnurmum). The core and protocol upstreams are GPL-3.0; the client interface is used with the author's agreement. Credits are recorded in the repository. I do not claim authorship of the upstream code.
 
 <a href="https://github.com/imbazyx/openwrt-netctrl"><img src="assets/card-netctrl.svg" alt="OpenWrt NetCtrl — web panel for a fleet of routers" width="100%"></a>
 
@@ -170,7 +172,7 @@ This model does not claim that I write source code, review it line by line, or m
 Own digital products built with AI tools. Flagship project: Unclavix.
 
 **DONMAF — Manager**
-Order management, logistics coordination and operations management: cold calls, warm calls, email campaigns, communication with drivers, logistics coordination, order support and control of the process from order intake to the delivery of small architectural forms.
+Order management, logistics coordination and operations management: cold calls, warm calls, email campaigns, communication with drivers, order support and control of the process from order intake to the delivery of small architectural forms.
 
 **YouTube — content creator and streamer**
 Content creation and live streaming on a YouTube channel.
@@ -184,8 +186,7 @@ One year.
 **Hotel Malikon, Taganrog — Assistant Administrator**
 January – April 2010. Coordinated 10 staff: one receptionist, three housekeepers and a restaurant team of two cooks and four waiters. Organized daily work processes and controlled service quality.
 
-**Military service**
-Completed military service.
+**Military service — completed.**
 
 **Social shelter, Taganrog**
 Work with children in a social institution.
