@@ -8,119 +8,150 @@
   <a href="README.ru.md"><img alt="Русская версия" src="https://img.shields.io/badge/Русский-версия-22D3EE?style=for-the-badge&labelColor=0D1320"></a>
 </p>
 
-## What I do
+## Introduction
 
-I organize and manage digital product development using AI-powered tools and autonomous AI agents.
+I organize the development of digital products with AI tools and AI agents.
 
-My focus is on project architecture planning, requirements engineering, task decomposition, workflow coordination, quality assurance and product delivery.
+I take a product idea, define what it has to do, break the work into tasks with clear dependencies, coordinate the AI agents that implement those tasks, and review the result against the original requirements before it is accepted.
 
-**I am not a professional software developer.** I focus on managing the development process, coordinating AI tools, validating results and ensuring that products meet their requirements.
+I do not write the source code myself. My work is the management structure around the code: requirements, decomposition, coordination, verification and acceptance.
 
-> Русскоязычная версия — [README.ru.md](README.ru.md)
+I have two university degrees and a background in coordinating people and operational processes. I am preparing for international work. Russian version: [README.ru.md](README.ru.md).
 
-## Core competencies
+## Professional Profile
 
-**Project management**
+- **Education:** Social Pedagogy (2008) and Management (2021).
+- **Operational background:** social institutions, hotel and restaurant operations, work in a school and a children's home, order management and logistics.
+- **Current focus:** AI-assisted digital product development — requirements, task decomposition, agent coordination, quality review and acceptance.
+- **Practical experience:** organizing parallel work of 5–10 AI agents with a separate observer agent reviewing their output.
 
-- Project planning
-- Requirements management
-- Task decomposition
-- Dependency management
-- Workflow organization
-- Progress tracking
-- Quality control
+I am not a professional software developer and I do not present myself as one. What I bring is the ability to turn an idea into an organized, structured and functional digital product through requirements management, AI agent coordination, process control and result validation.
 
-**AI-assisted development**
+## Core Competencies
 
-- AI agent orchestration
-- AI-assisted technical specification
-- Multi-agent workflow coordination
-- Management of AI-generated implementation
-- Result validation
-- Acceptance testing
+**Project and product management**
 
-**Operations management**
+- Requirements definition and documentation
+- Task decomposition and acceptance criteria
+- Dependency tracking across parallel workstreams
+- Project planning and progress control
+- Prioritization and scope decisions
+- Delivery and acceptance management
 
-- Process organization
-- Documentation management
-- Coordination of contributors
-- Quality assurance
-- Process optimization
+**AI operations**
 
-## Featured project — Unclavix
+- Coordination of 5–10 AI agents working in parallel
+- Task specification for agent-driven implementation
+- Organization of independent AI-assisted review
+- Evaluation of validation reports
+- Multi-agent workflow design
 
-<a href="https://h3363t.online"><img src="assets/card-unclavix.svg" alt="Unclavix — AI-managed product development case study" width="100%"></a>
+**Operations and coordination**
 
-**Unclavix — AI-managed digital product development case study.**
+- Team coordination (10 staff in hotel operations)
+- Order management and logistics coordination
+- Customer and partner communication (cold and warm calls, email campaigns)
+- Process organization, documentation and quality control
 
-Unclavix is an independently initiated messenger project developed with the assistance of AI-powered coding tools. The project demonstrates the ability to organize and manage a complex software development process without personally writing the source code.
+## AI Project Management Methodology
 
-Functional scope:
+**1. Requirements.** I define the goals, purpose, required functionality, constraints, priorities and expected results of the project. I use AI tools to refine requirements and prepare documentation, but the decisions stay with me.
 
-- Personal messaging
-- Communities
-- Social feed
-- Voting functionality
-- User profiles
-- Connections between users
+**2. Option analysis.** AI proposes implementation options. I analyze them, choose the preferred direction and make the project-level decision. I do not claim to perform professional software design at a developer level — I evaluate the options and select.
 
-Video calls are not implemented yet.
+> I define product requirements, evaluate AI-proposed technical approaches, select the preferred direction and make project-level decisions.
 
-**Status:** working product — testing and ongoing development. Closed invite-only network; no commercial operation is claimed.
+**3. Decomposition.** The project is split into tasks. Each task gets a purpose, requirements, dependencies, expected result and acceptance criteria. All tasks live in one centralized list, so the whole scope is visible in one place.
 
-### My role
+**4. Agent coordination.** Separate AI agents work in parallel on separate tasks or workstreams. I set the task boundaries, sequence them by dependency and track that the interfaces between tasks stay consistent with what was agreed in the requirements.
 
-- Product concept and vision
-- Requirements definition
-- Project planning
-- Technical task organization
-- Task decomposition
-- Dependency tracking
-- AI agent coordination
-- Functional validation
-- Testing coordination
-- Product acceptance
-- Ongoing product development management
+**5. Independent review.** A separate observer agent analyzes the output of the working agents: compliance with the requirements, connections between components, errors, implementation quality, possible weaknesses and whether the stated conditions were met. This review is a control step, not a guarantee: it reduces risk, it does not prove that a product is free of all errors or vulnerabilities.
 
-### How the work is organized
+> I organize independent AI-assisted reviews, coordinate testing, evaluate validation reports and manage the acceptance process.
+
+**6. Testing and acceptance.** When a task is delivered I organize functional checks and testing, run the automated checks the project provides, analyze the results, send problems back for correction and give final acceptance. The decision is based on reports and verification results, not on trust. After acceptance the next iteration starts from the requirements again.
 
 ```mermaid
 flowchart LR
-  A[Product vision] --> B[Requirements]
-  B --> C[Architecture planning]
-  C --> D[Task decomposition]
-  D --> E[AI-assisted implementation]
-  E --> F[Testing]
-  F --> G[Validation]
+  A[Requirements] --> B[Option analysis]
+  B --> C[Decomposition]
+  C --> D[AI agent coordination]
+  D --> E[Implementation by agents]
+  E --> F[Independent review]
+  F --> G[Testing]
   G --> H[Acceptance]
+  F -->|issues found| D
+  G -->|rework| D
   H --> A
 ```
 
-Implementation at the "AI-assisted implementation" stage is produced by AI coding agents. My work covers the stages around it: formulation, decomposition, coordination and acceptance.
+## Featured Project — Unclavix
 
-## Other projects
+<a href="https://h3363t.online"><img src="assets/card-unclavix.svg" alt="Unclavix — AI-assisted product development case study" width="100%"></a>
+
+**Unclavix is an independently initiated messenger and social communication platform developed through AI-assisted software development workflows. Work started in March 2026.**
+
+I lead the project from the product and management perspective: defining requirements, evaluating proposed solutions, prioritizing functionality, coordinating AI agents, organizing implementation tasks, reviewing validation reports and managing product acceptance.
+
+The project demonstrates my ability to organize and coordinate the development of a complex digital product using AI-powered tools without personally writing the source code.
+
+The platform is currently functional and undergoing testing, with ongoing development and additional features planned.
+
+**Confirmed functionality**
+
+- Personal messages
+- Social feed
+- Voting
+- Communities
+- User connections
+- User profiles
+
+Video calls are not implemented yet.
+
+**Status:** working product, undergoing testing and in ongoing development. Closed, invite-only network. No claims are made about commercial operation, user numbers, revenue or audience size.
+
+**My role**
+
+- Initiated the project and defined its concept
+- Formed the requirements
+- Made the decisions on development direction
+- Organized the technical implementation with AI
+- Coordinated task execution
+- Organized testing
+- Checked results against the requirements
+- Ongoing management of product development
+
+The project demonstrates AI-assisted digital product management, not personal software engineering.
+
+## Other Projects
 
 <a href="https://github.com/imbazyx/OpenFlux"><img src="assets/card-openflux.svg" alt="OpenFlux — tunnel over document-collaboration services" width="100%"></a>
 
-**Purpose:** a client that tunnels traffic over document-collaboration services, for networks where an ordinary VPN is blocked.
-**Problem:** direct tunnelling is unreliable on filtered networks.
-**Scope:** Android and Windows clients sharing one interface; exit-node operator build; per-app routing; in-app updates.
-**Role:** project organization, requirements and release coordination. The core and the client UI are derived from upstream open-source projects by other authors ([meepo161](https://github.com/meepo161), [p1neappleXpress](https://github.com/p1neappleXpress), [damnurmum](https://github.com/damnurmum)) and are used with their agreement; the credits are recorded in the repository.
-**Status:** released builds, maintained fork. License GPL-3.0.
+**OpenFlux — tunnel over document-collaboration services**
+
+- **Purpose:** connectivity for networks where an ordinary VPN is blocked.
+- **Scope:** Android and Windows clients sharing one interface; exit-node operator build; per-app routing; in-app updates.
+- **Status:** released builds, maintained fork. Upstream licence GPL-3.0.
+- **Role:** project organization, requirements and release coordination. The client interface comes from [meepo161](https://github.com/meepo161) and is used with the author's agreement; the core comes from [p1neappleXpress](https://github.com/p1neappleXpress) and parts of the protocol from [damnurmum](https://github.com/damnurmum), both open-source upstreams under GPL-3.0. Credits are recorded in the repository. I do not claim authorship of the upstream code.
 
 <a href="https://github.com/imbazyx/openwrt-netctrl"><img src="assets/card-netctrl.svg" alt="OpenWrt NetCtrl — web panel for a fleet of routers" width="100%"></a>
 
-**Purpose:** one web panel for a fleet of OpenWrt routers.
-**Problem:** routers have no single place for monitoring, configuration and access.
-**Scope:** real-time metrics, router map, SSH terminal in the browser, LuCI auto-login, metric history, UCI snapshots, configuration push, Telegram alerts, router agent, groups and tags, database backup.
-**Role:** project organization, requirements, task decomposition, acceptance of the delivered implementation.
-**Status:** working panel, distributed as a Docker container. License MIT.
+**OpenWrt NetCtrl — web panel for a fleet of routers**
 
-Related: [OpenWrt NetCtrl Android](https://github.com/imbazyx/openwrt-netctrl-android) — a native Android wrapper around the same panel (login screen plus WebView, so the UI updates without a new APK); release v1.1.0.
+- **Purpose:** one web panel for a fleet of OpenWrt routers.
+- **Scope:** real-time metrics, router map, SSH terminal in the browser, LuCI auto-login, metric history, UCI snapshots, configuration push, Telegram alerts, router agent, groups and tags, database backup.
+- **Status:** working panel, deployed as a Docker container built from the Dockerfile in the repository.
+- **Role:** project organization, requirements, task decomposition and acceptance of the delivered implementation. The implementation was produced with AI tools and reviewed against the requirements.
 
-## AI tools & workflow
+**OpenWrt NetCtrl Android — [imbazyx/openwrt-netctrl-android](https://github.com/imbazyx/openwrt-netctrl-android)**
 
-The tools below are used as an execution layer. They are not the subject of the work; the management model around them is.
+- **Purpose:** native Android wrapper around the same panel — a login screen plus a WebView, so the interface updates without a new APK.
+- **Status:** release v1.1.0.
+- **Role:** project organization, requirements and acceptance.
+
+## AI Tools & Workflow
+
+The tools below are the execution layer. They are not the subject of the work; the management model around them is.
 
 | Tool | Role in the workflow |
 |---|---|
@@ -129,27 +160,57 @@ The tools below are used as an execution layer. They are not the subject of the 
 | Qwen Code | Alternative implementation agent for separate task streams |
 | DeepSeek Harness | Agent orchestration and tooling for agent-driven tasks |
 
-Workflow: a task is formulated as a written specification, split into steps with explicit dependencies, assigned to an agent, then reviewed against the specification. A result is accepted only after it is compared with the original requirements. Findings are written down so the next task starts from verified facts rather than from assumptions.
+A task is written as a specification, split into steps with explicit dependencies, assigned to an agent, then reviewed against the specification. A result is accepted only after it is compared with the original requirements. Findings are written down so that the next task starts from verified facts instead of assumptions.
 
-What this model does not claim: that I write source code, review it line by line, or make architectural decisions on my own. Architecture options are proposed by AI tools and by contributors; I select, sequence and accept them against the product requirements.
+This model does not claim that I write source code, review it line by line, or make architectural decisions on my own. Architecture options are proposed by the AI tools (and, for OpenFlux, by the upstream authors); I select, sequence and accept them against the product requirements.
 
-## Education & background
+## Professional Experience
 
-**Education**
+**Independent digital project management — present**
+Own digital products built with AI tools. Flagship project: Unclavix.
 
-- Specialist Degree in Social Pedagogy — Taganrog State Pedagogical Institute, 2008
-- Master's Degree in Management, specialization Political Management — Southern Federal University, Taganrog, 2021
+**DONMAF — Manager**
+Order management, logistics coordination and operations management: cold calls, warm calls, email campaigns, communication with drivers, logistics coordination, order support and control of the process from order intake to the delivery of small architectural forms.
 
-**Professional background**
+**YouTube — content creator and streamer**
+Content creation and live streaming on a YouTube channel.
 
-- Social Shelter, Taganrog — social work
-- Military service
-- Hotel Malikon — assistant administrator
-- School No. 29 — teacher
-- Children's Home No. 3 — social educator and educator
-- Digital content creation and YouTube streaming
-- DONMAF — management activities (2016–2017)
-- Independent digital product management — current
+**Children's Home No. 3, Taganrog — Social Educator, Educator**
+Three years. Work with children in a children's home.
+
+**School No. 29, Taganrog — Teacher**
+One year.
+
+**Hotel Malikon, Taganrog — Assistant Administrator**
+January – April 2010. Coordinated 10 staff: one receptionist, three housekeepers and a restaurant team of two cooks and four waiters. Organized daily work processes and controlled service quality.
+
+**Military service**
+Completed military service.
+
+**Social shelter, Taganrog**
+Work with children in a social institution.
+
+## Education
+
+- **Master's Degree in Management** — Southern Federal University (SFedU), Taganrog, 2021. Specialization: Political Management.
+- **Specialist Degree in Social Pedagogy** — Taganrog State Pedagogical Institute (TGPI), 2008.
+
+## Languages
+
+- **Russian** — native (professional working language)
+- **English** — learning; not yet at working level. All professional communication is currently in Russian.
+
+## Career Interests
+
+**Primary targets:** AI Project Coordinator, Digital Project Coordinator, AI Operations Coordinator, Project Coordinator, Digital Product Coordinator.
+
+**Secondary targets:** Operations Coordinator, Business Process Coordinator, Logistics Coordinator, Administrative Coordinator, Junior Project Manager.
+
+**Sectors:** IT, EdTech, digital transformation, operations, logistics, hospitality management, administrative management, international service companies.
+
+**Conditions:** open to office, remote and hybrid work; ready to relocate; open to a Russian-speaking company abroad or an international team where the working communication is Russian; willing to learn the local language; open to starting below my current level; open to different industries.
+
+**Relocation note:** relocation abroad requires a work permit and visa sponsorship from the employer.
 
 ## Contact
 
